@@ -1,0 +1,36 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+93
+'Un gusto usuario, por favor digite su edad en el siguiente recuadro para darle acceso total'
+5
+1
+4
+edad
+6
+1
+5
+edadF
+7
+18-edad
+7
+0
+1
+8
+edad>=18
+4
+1
+76
+'Disculpas usuario, aun le faltan ' ,edadF, ' para ingresar a la plataforma'
+13
+4
+1
+129
+'Bienvendio usuario, tu edad al ser de ' ,edad, ' puedes ingresar con total libertar a las funciones necesarias de la aplicación'
+13
+1

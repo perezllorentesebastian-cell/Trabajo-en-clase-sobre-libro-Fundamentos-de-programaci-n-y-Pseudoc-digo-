@@ -1,0 +1,53 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+169
+'En los siguientes recuadros se le pedira que ingrese un valor para cada uno el cual de una fracción para determinar si es una fracción propia o por otra parte impropia'
+4
+1
+23
+'Ingresar un numerador'
+5
+1
+9
+numerador
+4
+1
+30
+'Ahora ingrese un denominador'
+5
+1
+11
+denominador
+7
+0
+1
+21
+numerador=denominador
+7
+0
+1
+21
+numerador>denominador
+4
+1
+26
+'es una fracción impropia'
+13
+4
+1
+23
+'es una fracción igual'
+13
+13
+4
+1
+24
+'es una fracción propia'
+13
+1

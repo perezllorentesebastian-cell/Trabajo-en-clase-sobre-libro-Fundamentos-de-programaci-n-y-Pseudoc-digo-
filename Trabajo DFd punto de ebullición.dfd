@@ -1,0 +1,36 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+145
+'En el siguiente recuadro por favor ingrese un valor para comprobar si es mayor o menor que el punto de ebullición del agua en grados Fahrenheit'
+5
+1
+5
+valor
+6
+1
+1
+x
+14
+(valor*9/5)+32
+7
+0
+1
+6
+x>=212
+4
+1
+130
+'El número ingresado fue ' ,valor, '°C el cual es menor que el punto de ebullición del agua, esto como resultado te da ' ,x, '°F.'
+13
+4
+1
+130
+'El número ingresado fue ' ,valor, '°C el cual es mayor que el punto de ebullición del agua, esto como resultado te da ' ,x, '°F.'
+13
+1
